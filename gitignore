@@ -1,0 +1,10 @@
+# Secrets - never commit these
+.env
+.streamlit/secrets.toml
+
+# Generated / local-only
+cache/
+output/
+__pycache__/
+*.pyc
+.DS_Store
